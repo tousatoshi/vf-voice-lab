@@ -1,0 +1,359 @@
+{
+  "pair_id": "P7",
+  "spk_a": "F1",
+  "spk_b": "XZ",
+  "pair_type": "跨语言",
+  "config": "C2",
+  "controllable": true,
+  "endpoint_span": {
+    "t0_ecapa": 0.37966033096656787,
+    "t1_ecapa": 0.6203396690334322,
+    "delta_ecapa": 0.2406793380668643,
+    "t0_wavlm": 0.46429363649254884,
+    "t1_wavlm": 0.5357063635074512,
+    "delta_wavlm": 0.07141272701490231
+  },
+  "spearman_rho": 0.9819805060619657,
+  "mean_pos_error": 0.028725860998066177,
+  "measured_curve_points": [
+    {
+      "alpha": 0.0,
+      "mean_t_tilde_ecapa": -2.466330365964257e-05,
+      "std_t_tilde_ecapa": 0.010519289074627094,
+      "mean_t_tilde_wavlm": -0.0009864281690744631
+    },
+    {
+      "alpha": 0.25,
+      "mean_t_tilde_ecapa": 0.2023889411963109,
+      "std_t_tilde_ecapa": 0.0265792176304427,
+      "mean_t_tilde_wavlm": 0.2893940628456659
+    },
+    {
+      "alpha": 0.5,
+      "mean_t_tilde_ecapa": 0.46983266250475025,
+      "std_t_tilde_ecapa": 0.010138464075117011,
+      "mean_t_tilde_wavlm": 0.579718453605623
+    },
+    {
+      "alpha": 0.75,
+      "mean_t_tilde_ecapa": 0.8149570713860966,
+      "std_t_tilde_ecapa": 0.047509922338956824,
+      "mean_t_tilde_wavlm": 0.8733031673356595
+    },
+    {
+      "alpha": 1.0,
+      "mean_t_tilde_ecapa": 1.0008691740016358,
+      "std_t_tilde_ecapa": 0.04863617983364034,
+      "mean_t_tilde_wavlm": 1.0005457989790163
+    }
+  ],
+  "isotonic_fit_grid": [
+    {
+      "alpha": 0.0,
+      "fitted_t_tilde": 0.0
+    },
+    {
+      "alpha": 0.05,
+      "fitted_t_tilde": 0.0405
+    },
+    {
+      "alpha": 0.1,
+      "fitted_t_tilde": 0.081
+    },
+    {
+      "alpha": 0.15,
+      "fitted_t_tilde": 0.1214
+    },
+    {
+      "alpha": 0.2,
+      "fitted_t_tilde": 0.1619
+    },
+    {
+      "alpha": 0.25,
+      "fitted_t_tilde": 0.2024
+    },
+    {
+      "alpha": 0.3,
+      "fitted_t_tilde": 0.2559
+    },
+    {
+      "alpha": 0.35,
+      "fitted_t_tilde": 0.3094
+    },
+    {
+      "alpha": 0.4,
+      "fitted_t_tilde": 0.3629
+    },
+    {
+      "alpha": 0.45,
+      "fitted_t_tilde": 0.4163
+    },
+    {
+      "alpha": 0.5,
+      "fitted_t_tilde": 0.4698
+    },
+    {
+      "alpha": 0.55,
+      "fitted_t_tilde": 0.5389
+    },
+    {
+      "alpha": 0.6,
+      "fitted_t_tilde": 0.6079
+    },
+    {
+      "alpha": 0.65,
+      "fitted_t_tilde": 0.6769
+    },
+    {
+      "alpha": 0.7,
+      "fitted_t_tilde": 0.7459
+    },
+    {
+      "alpha": 0.75,
+      "fitted_t_tilde": 0.815
+    },
+    {
+      "alpha": 0.8,
+      "fitted_t_tilde": 0.852
+    },
+    {
+      "alpha": 0.85,
+      "fitted_t_tilde": 0.889
+    },
+    {
+      "alpha": 0.9,
+      "fitted_t_tilde": 0.926
+    },
+    {
+      "alpha": 0.95,
+      "fitted_t_tilde": 0.963
+    },
+    {
+      "alpha": 1.0,
+      "fitted_t_tilde": 1.0
+    }
+  ],
+  "lookup_table": [
+    {
+      "target_position_t": 0.0,
+      "recommended_alpha": 0.0
+    },
+    {
+      "target_position_t": 0.05,
+      "recommended_alpha": 0.05
+    },
+    {
+      "target_position_t": 0.1,
+      "recommended_alpha": 0.1
+    },
+    {
+      "target_position_t": 0.15,
+      "recommended_alpha": 0.2
+    },
+    {
+      "target_position_t": 0.2,
+      "recommended_alpha": 0.25
+    },
+    {
+      "target_position_t": 0.25,
+      "recommended_alpha": 0.3
+    },
+    {
+      "target_position_t": 0.3,
+      "recommended_alpha": 0.35
+    },
+    {
+      "target_position_t": 0.35,
+      "recommended_alpha": 0.4
+    },
+    {
+      "target_position_t": 0.4,
+      "recommended_alpha": 0.45
+    },
+    {
+      "target_position_t": 0.45,
+      "recommended_alpha": 0.5
+    },
+    {
+      "target_position_t": 0.5,
+      "recommended_alpha": 0.5
+    },
+    {
+      "target_position_t": 0.55,
+      "recommended_alpha": 0.55
+    },
+    {
+      "target_position_t": 0.6,
+      "recommended_alpha": 0.6
+    },
+    {
+      "target_position_t": 0.65,
+      "recommended_alpha": 0.65
+    },
+    {
+      "target_position_t": 0.7,
+      "recommended_alpha": 0.65
+    },
+    {
+      "target_position_t": 0.75,
+      "recommended_alpha": 0.7
+    },
+    {
+      "target_position_t": 0.8,
+      "recommended_alpha": 0.75
+    },
+    {
+      "target_position_t": 0.85,
+      "recommended_alpha": 0.8
+    },
+    {
+      "target_position_t": 0.9,
+      "recommended_alpha": 0.85
+    },
+    {
+      "target_position_t": 0.95,
+      "recommended_alpha": 0.95
+    },
+    {
+      "target_position_t": 1.0,
+      "recommended_alpha": 1.0
+    }
+  ],
+  "raw_samples": [
+    {
+      "alpha": 0.0,
+      "seed": 42,
+      "t_hat_ecapa": 0.376842528678676,
+      "t_tilde_ecapa": -0.01170770333059928,
+      "t_hat_wavlm": 0.47173671192964745,
+      "t_tilde_wavlm": 0.10422617575639409,
+      "pos_error": 0.01170770333059928
+    },
+    {
+      "alpha": 0.0,
+      "seed": 101,
+      "t_hat_ecapa": 0.3791407222984547,
+      "t_tilde_ecapa": -0.002158925117073513,
+      "t_hat_wavlm": 0.45727392085227564,
+      "t_tilde_wavlm": -0.09829782356313518,
+      "pos_error": 0.002158925117073513
+    },
+    {
+      "alpha": 0.0,
+      "seed": 2024,
+      "t_hat_ecapa": 0.3829799340797749,
+      "t_tilde_ecapa": 0.013792638536693866,
+      "t_hat_wavlm": 0.4636589461190497,
+      "t_tilde_wavlm": -0.008887636700482296,
+      "pos_error": 0.013792638536693866
+    },
+    {
+      "alpha": 0.25,
+      "seed": 42,
+      "t_hat_ecapa": 0.4197697392388219,
+      "t_tilde_ecapa": 0.16665081678557309,
+      "t_hat_wavlm": 0.48743461173218056,
+      "t_tilde_wavlm": 0.32404553371561745,
+      "pos_error": 0.08334918321442691
+    },
+    {
+      "alpha": 0.25,
+      "seed": 101,
+      "t_hat_ecapa": 0.43509990610609783,
+      "t_tilde_ecapa": 0.23034621743943812,
+      "t_hat_wavlm": 0.4835899456207666,
+      "t_tilde_wavlm": 0.27020826587662805,
+      "pos_error": 0.019653782560561883
+    },
+    {
+      "alpha": 0.25,
+      "seed": 2024,
+      "t_hat_ecapa": 0.4302438567523288,
+      "t_tilde_ecapa": 0.21016978936392147,
+      "t_hat_wavlm": 0.4838556097538924,
+      "t_tilde_wavlm": 0.27392838894475213,
+      "pos_error": 0.03983021063607853
+    },
+    {
+      "alpha": 0.5,
+      "seed": 42,
+      "t_hat_ecapa": 0.496008938808079,
+      "t_tilde_ecapa": 0.4834175163353148,
+      "t_hat_wavlm": 0.5005477269706218,
+      "t_tilde_wavlm": 0.5076698789349898,
+      "pos_error": 0.016582483664685177
+    },
+    {
+      "alpha": 0.5,
+      "seed": 101,
+      "t_hat_ecapa": 0.49206036630692385,
+      "t_tilde_ecapa": 0.46701156918226844,
+      "t_hat_wavlm": 0.5067591409009277,
+      "t_tilde_wavlm": 0.5946489678165795,
+      "pos_error": 0.03298843081773156
+    },
+    {
+      "alpha": 0.5,
+      "seed": 2024,
+      "t_hat_ecapa": 0.49014873042620805,
+      "t_tilde_ecapa": 0.45906890199666767,
+      "t_hat_wavlm": 0.5097718686246161,
+      "t_tilde_wavlm": 0.6368365140652998,
+      "pos_error": 0.040931098003332334
+    },
+    {
+      "alpha": 0.75,
+      "seed": 42,
+      "t_hat_ecapa": 0.5721564011575163,
+      "t_tilde_ecapa": 0.7998030563698416,
+      "t_hat_wavlm": 0.5252524194300094,
+      "t_tilde_wavlm": 0.8536123109363938,
+      "pos_error": 0.049803056369841614
+    },
+    {
+      "alpha": 0.75,
+      "seed": 101,
+      "t_hat_ecapa": 0.5912709754144371,
+      "t_tilde_ecapa": 0.8792223135875528,
+      "t_hat_wavlm": 0.5304752962593035,
+      "t_tilde_wavlm": 0.9267488098157056,
+      "pos_error": 0.12922231358755276
+    },
+    {
+      "alpha": 0.75,
+      "seed": 2024,
+      "t_hat_ecapa": 0.5639836018100983,
+      "t_tilde_ecapa": 0.7658458442008956,
+      "t_hat_wavlm": 0.5242480758589066,
+      "t_tilde_wavlm": 0.839548381254879,
+      "pos_error": 0.01584584420089563
+    },
+    {
+      "alpha": 1.0,
+      "seed": 42,
+      "t_hat_ecapa": 0.6106740452359593,
+      "t_tilde_ecapa": 0.959840242726662,
+      "t_hat_wavlm": 0.538086403655922,
+      "t_tilde_wavlm": 1.03332795494526,
+      "pos_error": 0.04015975727333798
+    },
+    {
+      "alpha": 1.0,
+      "seed": 101,
+      "t_hat_ecapa": 0.6139796645200662,
+      "t_tilde_ecapa": 0.9735747797694249,
+      "t_hat_wavlm": 0.5293021627785303,
+      "t_tilde_wavlm": 0.9103212971045836,
+      "pos_error": 0.02642522023057514
+    },
+    {
+      "alpha": 1.0,
+      "seed": 2024,
+      "t_hat_ecapa": 0.636992874014407,
+      "t_tilde_ecapa": 1.0691924995088207,
+      "t_hat_wavlm": 0.5398474550683817,
+      "t_tilde_wavlm": 1.0579881448872048,
+      "pos_error": 0.06919249950882067
+    }
+  ]
+}

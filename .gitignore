@@ -1,0 +1,43 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Environment & Local Secrets
+.env
+.env.*
+!.env.example
+
+# Build & Release Artifacts
+dist/
+build/
+
+# Logs & OS Metadata
+*.log
+.DS_Store
+Thumbs.db
+
+# Runtime Generated Voice Assets, Caches & Previews
+registry/voices/*
+!registry/voices/.gitkeep
+registry/audit.jsonl
+
+vf_sources/uploaded/*
+!vf_sources/uploaded/.gitkeep
+vf_sources/embeddings/*
+!vf_sources/embeddings/.gitkeep
+
+masters/previews/*
+!masters/previews/.gitkeep
+
+packs/*
+!packs/.gitkeep
+
+renders/tmp_service_exchange/*
+!renders/tmp_service_exchange/.gitkeep
+
+calibrations/cal_vf_*

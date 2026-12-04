@@ -1,0 +1,99 @@
+{
+  "pair_id": "P1",
+  "spk_a": "F1",
+  "spk_b": "F2",
+  "pair_type": "同性别近音高",
+  "config": "C3",
+  "endpoint_span": {
+    "t0": 0.31171350321378105,
+    "t1": 0.6882864967862189,
+    "delta": 0.37657299357243784
+  },
+  "spearman_rho": 0.9746794344808964,
+  "isotonic_fit_grid": [
+    {
+      "alpha": 0.0,
+      "fitted_t_tilde": 0.0
+    },
+    {
+      "alpha": 0.05,
+      "fitted_t_tilde": 0.0
+    },
+    {
+      "alpha": 0.1,
+      "fitted_t_tilde": 0.0
+    },
+    {
+      "alpha": 0.15,
+      "fitted_t_tilde": 0.0
+    },
+    {
+      "alpha": 0.2,
+      "fitted_t_tilde": 0.0
+    },
+    {
+      "alpha": 0.25,
+      "fitted_t_tilde": 0.0
+    },
+    {
+      "alpha": 0.3,
+      "fitted_t_tilde": 0.0143
+    },
+    {
+      "alpha": 0.35,
+      "fitted_t_tilde": 0.0287
+    },
+    {
+      "alpha": 0.4,
+      "fitted_t_tilde": 0.043
+    },
+    {
+      "alpha": 0.45,
+      "fitted_t_tilde": 0.0574
+    },
+    {
+      "alpha": 0.5,
+      "fitted_t_tilde": 0.0717
+    },
+    {
+      "alpha": 0.55,
+      "fitted_t_tilde": 0.1231
+    },
+    {
+      "alpha": 0.6,
+      "fitted_t_tilde": 0.1745
+    },
+    {
+      "alpha": 0.65,
+      "fitted_t_tilde": 0.2259
+    },
+    {
+      "alpha": 0.7,
+      "fitted_t_tilde": 0.2772
+    },
+    {
+      "alpha": 0.75,
+      "fitted_t_tilde": 0.3286
+    },
+    {
+      "alpha": 0.8,
+      "fitted_t_tilde": 0.4629
+    },
+    {
+      "alpha": 0.85,
+      "fitted_t_tilde": 0.5972
+    },
+    {
+      "alpha": 0.9,
+      "fitted_t_tilde": 0.7315
+    },
+    {
+      "alpha": 0.95,
+      "fitted_t_tilde": 0.8657
+    },
+    {
+      "alpha": 1.0,
+      "fitted_t_tilde": 1.0
+    }
+  ]
+}
